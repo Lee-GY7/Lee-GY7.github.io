@@ -1,0 +1,275 @@
+{
+ "v": 1,
+ "template": "atlas",
+ "info": {
+  "nameKo": "이가영",
+  "nameEn": "Lee, Ga-Yeong",
+  "email": "xzoren7590@gmail.com",
+  "insta": "@x.zoren",
+  "school": "호서대학교 실내디자인학과",
+  "titleKo": "MOIRÉ",
+  "titleEn": "MOIRÉ",
+  "subtitle": "경험의 중첩, 정체성의 형성",
+  "concept": "무엇을 위해 소비하는가?",
+  "keywords": [
+   "",
+   "",
+   ""
+  ],
+  "desc": "타인의 시선에 맞춘 경험의 반복은 경험의 파편화를 야기합니다. 쏟아지는 브랜드, POP-UP 공간 속에서 ‘나’ 라는 정체성을 온전히 구축해나가고 있나요? \n\n현대의 Z세대는 단순한 소비를 넘어 낯설고 새로운 경험을 적극적으로 탐색하는 '경험 수집가'들입니다. 이들은 공간이 제공하는몰입감 속에서 타인과 관계를 맺고, 스스로자아를 발견하며 정체성을 구축해 나갑니다. 본 프로젝트는 이들이 일상과 완전히 단절된 압도적인 공간 속에서 스스로를 필터링하고 새로운 정체성을 입을 수 있는 거대한 '정체성 변환소'를 제안합니다",
+  "loc": "반포교 | 잠수교",
+  "program": "interactive exhibition",
+  "area": "",
+  "year": "2027",
+  "positioning": "",
+  "about": "",
+  "youtube": "",
+  "github": "Lee-GY",
+  "repoMode": "user",
+  "repo": "portfolio"
+ },
+ "brand": {
+  "c1": "#FFFFFF",
+  "c2": "#EDEDED",
+  "c3": "#C24471",
+  "font": "modern",
+  "bg": "brand"
+ },
+ "motion": {
+  "intro": "curtain",
+  "reveal": "up",
+  "image": "none",
+  "progress": true,
+  "marquee": false,
+  "cursor": false
+ },
+ "sections": {
+  "concept": true,
+  "video": false,
+  "gallery": true,
+  "process": true,
+  "drawing": true,
+  "panel": true,
+  "about": true
+ },
+ "images": [
+  {
+   "out": "01-hero.jpg",
+   "name": "MOIRE 이가영_p06_10.jpg",
+   "cat": "hero",
+   "caption": "",
+   "w": 1172,
+   "h": 1170
+  },
+  {
+   "out": "02-render.jpg",
+   "name": "잠수교 컬러링 2.png",
+   "cat": "render",
+   "caption": "",
+   "w": 1800,
+   "h": 388
+  },
+  {
+   "out": "03-render.jpg",
+   "name": "MOIRE 이가영_p06_7.jpg",
+   "cat": "render",
+   "caption": "",
+   "w": 1440,
+   "h": 1345
+  },
+  {
+   "out": "04-render.jpg",
+   "name": "메인 캇트.png",
+   "cat": "render",
+   "caption": "",
+   "w": 1697,
+   "h": 1800
+  },
+  {
+   "out": "05-render.jpg",
+   "name": "04_MOIRE_1공간_저울컷.png",
+   "cat": "render",
+   "caption": "",
+   "w": 1800,
+   "h": 1682
+  },
+  {
+   "out": "06-render.jpg",
+   "name": "1공간 전체샷 포토샵 2.png",
+   "cat": "render",
+   "caption": "",
+   "w": 1800,
+   "h": 1415
+  },
+  {
+   "out": "07-render.jpg",
+   "name": "03_MOIRE_1공간_컨셉컷.png",
+   "cat": "render",
+   "caption": "",
+   "w": 1800,
+   "h": 1013
+  },
+  {
+   "out": "08-render.jpg",
+   "name": "02_MOIRE_1공간_메인컷.png",
+   "cat": "render",
+   "caption": "",
+   "w": 1800,
+   "h": 1686
+  },
+  {
+   "out": "09-render.jpg",
+   "name": "MOIRE 이가영_p07_12.jpg",
+   "cat": "render",
+   "caption": "",
+   "w": 924,
+   "h": 726
+  },
+  {
+   "out": "10-render.jpg",
+   "name": "06_MOIRE_2공간_출구컷.png",
+   "cat": "render",
+   "caption": "",
+   "w": 1800,
+   "h": 1686
+  },
+  {
+   "out": "11-render.jpg",
+   "name": "07_MOIRE_3공간_입구컷.png",
+   "cat": "render",
+   "caption": "",
+   "w": 1800,
+   "h": 1414
+  },
+  {
+   "out": "12-render.jpg",
+   "name": "08_MOIRE_3공간_활동컷.png",
+   "cat": "render",
+   "caption": "",
+   "w": 1800,
+   "h": 1675
+  },
+  {
+   "out": "13-render.jpg",
+   "name": "09_MOIRE_4공간_전이공간전이 캇트.png",
+   "cat": "render",
+   "caption": "",
+   "w": 1800,
+   "h": 1675
+  },
+  {
+   "out": "14-render.jpg",
+   "name": "10_MOIRE_4공간_메인라운지광장.png",
+   "cat": "render",
+   "caption": "",
+   "w": 1800,
+   "h": 1686
+  },
+  {
+   "out": "15-diagram.jpg",
+   "name": "MOIRE 이가영_p08.jpg",
+   "cat": "diagram",
+   "caption": "persona lab + lounge 공간 세부내용 및 설계의도",
+   "w": 1800,
+   "h": 1278
+  },
+  {
+   "out": "16-diagram.jpg",
+   "name": "MOIRE 이가영_p01.jpg",
+   "cat": "diagram",
+   "caption": "analysis 경험의 수집과 휘발 과정,",
+   "w": 1800,
+   "h": 1278
+  },
+  {
+   "out": "17-diagram.jpg",
+   "name": "MOIRE 이가영_p02.jpg",
+   "cat": "diagram",
+   "caption": "site analysis 사이트 선정 이유와 분석 및 조닝",
+   "w": 1800,
+   "h": 1278
+  },
+  {
+   "out": "18-diagram.jpg",
+   "name": "MOIRE 이가영_p05.jpg",
+   "cat": "diagram",
+   "caption": "sensory archive 공간 세부내용 및 설계의도",
+   "w": 1800,
+   "h": 1278
+  },
+  {
+   "out": "19-diagram.jpg",
+   "name": "MOIRE 이가영_p03.jpg",
+   "cat": "diagram",
+   "caption": "concept * 공간을 통한 휘발적 감각의 정체성 치환",
+   "w": 1800,
+   "h": 1278
+  },
+  {
+   "out": "20-drawing.jpg",
+   "name": "도면용 2_p01.jpg",
+   "cat": "drawing",
+   "caption": "74000 13000",
+   "w": 1800,
+   "h": 1273
+  },
+  {
+   "out": "21-drawing.jpg",
+   "name": "도면용 1_p01.jpg",
+   "cat": "drawing",
+   "caption": "74000",
+   "w": 1800,
+   "h": 1273
+  },
+  {
+   "out": "22-drawing.jpg",
+   "name": "MOIRE 이가영_p04_5.jpg",
+   "cat": "drawing",
+   "caption": "",
+   "w": 964,
+   "h": 342
+  },
+  {
+   "out": "23-drawing.jpg",
+   "name": "section (front no cut)_p01.jpg",
+   "cat": "drawing",
+   "caption": "",
+   "w": 1800,
+   "h": 1273
+  },
+  {
+   "out": "24-drawing.jpg",
+   "name": "section (no cut)_p01.jpg",
+   "cat": "drawing",
+   "caption": "",
+   "w": 1800,
+   "h": 1273
+  },
+  {
+   "out": "25-drawing.jpg",
+   "name": "section 1_p01.jpg",
+   "cat": "drawing",
+   "caption": "",
+   "w": 1800,
+   "h": 1273
+  },
+  {
+   "out": "26-drawing.jpg",
+   "name": "section 2_p01.jpg",
+   "cat": "drawing",
+   "caption": "",
+   "w": 1800,
+   "h": 1273
+  },
+  {
+   "out": "27-panel.jpg",
+   "name": "졸전 패널 (20231601 이가영) 1_p01.jpg",
+   "cat": "panel",
+   "caption": "analysis",
+   "w": 900,
+   "h": 1800
+  }
+ ],
+ "videos": [],
+ "savedAt": "2026-12-01T12:18:44.045Z"
+}
